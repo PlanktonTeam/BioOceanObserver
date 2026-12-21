@@ -147,9 +147,14 @@ app_ui <- function(request) {
         shiny::HTML("<i>Trichodesmium</i> on the Great Barrier Reef"),
         shiny::tagList(section_banner(shiny::HTML("<i>Trichodesmium</i> on the Great Barrier Reef")), 
         mod_Case2_ui("Case2_1"))
-      )
-    ),
-
+      ),
+      bslib::nav_panel(
+        shiny::HTML("Ocean Acidification in Australia"),
+        shiny::tagList(section_banner(shiny::HTML("Ocean Acidification in Australia")), 
+        mod_Case3_ui("Case3_1"))
+      ),
+   ),
+  
     # ── 7. GitHub menu (icon only, right-aligned) ─────────────────
     bslib::nav_menu(
       title = shiny::icon("github"),
@@ -214,3 +219,4 @@ golem_add_external_resources <- function(){
                      rel="stylesheet")
   )
 }
+  

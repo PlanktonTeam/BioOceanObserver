@@ -13,14 +13,9 @@ fImagesCaptions <- function(case_id) {
       ),
       captionsList = list(
         tagList("Figure 1: A ", tags$i("Noctiluca"), "cell"),
-        tagList(
-          "Figure 2: Showing the changing range of ",
-          tags$i("Noctiluca")
-        ),
-        tagList("Figure 3: Increasing abundance at Maria Island"),
-        tagList(
-          "Figure 4: Model output showing dependence on food availability"
-        )
+        tagList("Figure 2: Decadal range expansion of ", tags$i("Noctiluca"), " across Australia and the Southern Ocean"),
+        tagList("Figure 3: Increasing ", tags$i("Noctiluca"), " abundance and seasonal cycle at Maria Island NRS"),
+        tagList("Figure 4: Model output showing ", tags$i("Noctiluca"), " dependence on food availability and temperature")
       )
     ),
     "Tricho" = list(
@@ -31,15 +26,31 @@ fImagesCaptions <- function(case_id) {
         "www/Tricho/Picture4.png"
       ),
       captionsList = list(
-        tagList("Figure 1: A bundle of ", tags$i("Trichodesmium"), "cells"),
-        tagList(
-          "Figure 2: Showing the changing range of ",
-          tags$i("Trichodesmium")
-        ),
-        tagList("Figure 3: Increasing abundance at Maria Island"),
-        tagList(
-          "Figure 4: Model output showing dependence on food availability"
-        )
+        tagList("Figure 1: A bundle of ", tags$i("Trichodesmium"), " cells"),
+        tagList("Figure 2: Increasing abundance of ", tags$i("Trichodesmium"), 
+          "at Yongala and in the Coral Sea"),
+        tagList("Figure 3: Temperature preference curves for each species 
+          showing the temperature niche of ", tags$i("T. thiebautii"), " (orange) and ", 
+          tags$i("T. erythraeum"), " (blue) and ", tags$i("T. spp."), " (green)"),
+        tagList("Figure 4: Species distribution model output across seasons")
+      )
+    ),
+    "OA" = list(
+      imagesList = c(
+        "www/OA/Picture1.png",
+        "www/OA/Picture2.png",
+        "www/OA/Picture3.png",
+        "www/OA/Picture4.png"
+      ),
+      captionsList = list(
+        tagList("Figure 1: Examples of calcifying zooplankton"),
+        tagList("Figure 2: Significant decadal rates of change for pH, aragonite saturation and PC1 scores at the NRS"),
+        tagList("Figure 3: Time series and seasonal cycle of PC1 calcifier scores, 
+        pH and Aragnite saturation state, relationship of PC1 to pH and Aragonite 
+        saturation state at Maria Island"),
+        tagList("Figure 4: Time series and seasonal cycle of PC1 calcifier scores, 
+        pH and Aragnite saturation state, relationship of PC1 to pH and Aragonite 
+        saturation state at Yongala")
       )
     ),
     # Add more cases as needed
